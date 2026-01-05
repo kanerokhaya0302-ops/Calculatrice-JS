@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculatrice JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Calculatrice arithmétique</h1>
+
+    <form id="calcForm">
+        <label>
+            Nombre 1 :
+            <input type="number" id="nb1" required>
+        </label>
+
+        <label>
+            Nombre 2 :
+            <input type="number" id="nb2" required>
+        </label>
+
+        <button type="submit">Calculer</button>
+    </form>
+
+    <div id="resultats">
+        <p id="message"></p>
+        <ul>
+            <li>Somme : <span id="somme">-</span></li>
+            <li>Différence : <span id="difference">-</span></li>
+            <li>Produit : <span id="produit">-</span></li>
+            <li>Quotient : <span id="quotient">-</span></li>
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
